@@ -1,3 +1,5 @@
+Research Question: How are rising mortgage rates affecting the Housing Market? (Is it still worth to buy a house now?, Could it be good time to buy a house in 5 years?, Are there differencies when comparing Switzerland to the USA?)
+
 Possible Datasets:
 
 Netherland: https://www.kadaster.nl/zakelijk/vastgoedinformatie/vastgoedcijfers/vastgoeddashboard/aantal-woningen
