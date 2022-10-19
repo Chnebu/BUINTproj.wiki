@@ -5,7 +5,7 @@ https://www.credit-suisse.com/media/assets/private-banking/docs/ch/privatkunden/
 https://www.credit-suisse.com/ch/en/private-clients/mortgages/schweizer-immobilienmarkt-aktuelle-fakten.html
 https://www.credit-suisse.com/media/assets/private-banking/docs/ch/privatkunden/eigenheim-finanzieren/immobilienmonitor-q4-2021-en.pdf
 
-SWITZERLAND STATS:
+SWITZERLAND STATS---------------------------------------------------------------------------------------------------------------
 home ownership %age:
 https://tradingeconomics.com/switzerland/home-ownership-rate
 
@@ -47,7 +47,7 @@ https://data.snb.ch/en/topics/finma/cube/zavesic?fromDate=2019-08&toDate=2022-08
 central bank balance sheet:
 https://tradingeconomics.com/switzerland/central-bank-balance-sheet
 
-USA OFFICIAL STATS:
+USA OFFICIAL STATS: ----------------------------------------------------------------------------------------------------
 30y mortgage interest rates (or why the real estate bubble will burst:D)
 https://fred.stlouisfed.org/series/MORTGAGE30US
 and table data: https://www.freddiemac.com/pmms/pmms30
