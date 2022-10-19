@@ -5,7 +5,7 @@ https://www.credit-suisse.com/media/assets/private-banking/docs/ch/privatkunden/
 https://www.credit-suisse.com/ch/en/private-clients/mortgages/schweizer-immobilienmarkt-aktuelle-fakten.html
 https://www.credit-suisse.com/media/assets/private-banking/docs/ch/privatkunden/eigenheim-finanzieren/immobilienmonitor-q4-2021-en.pdf
 
-SWITZERLAND STATS:----------------------------------------------------------------------------------------------
+SWITZERLAND STATS:---------------------------------------------------------------------------------------------------
 home ownership %age:
 https://tradingeconomics.com/switzerland/home-ownership-rate
 
