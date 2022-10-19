@@ -1,5 +1,10 @@
 Research Question: How are rising mortgage rates affecting the Housing Market? (Is it still worth to buy a house now?, Could it be good time to buy a house in 5 years?, Are there differencies when comparing Switzerland to the USA?)
 
+Example papers:
+https://www.credit-suisse.com/media/assets/private-banking/docs/ch/privatkunden/eigenheim-finanzieren/immobilienstudie-2022-en.pdf
+https://www.credit-suisse.com/ch/en/private-clients/mortgages/schweizer-immobilienmarkt-aktuelle-fakten.html
+https://www.credit-suisse.com/media/assets/private-banking/docs/ch/privatkunden/eigenheim-finanzieren/immobilienmonitor-q4-2021-en.pdf
+
 home ownership %age:
 https://tradingeconomics.com/switzerland/home-ownership-rate
 
