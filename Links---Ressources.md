@@ -11,18 +11,38 @@ https://data.snb.ch/en/topics/ziredev/cube/zikrepro?fromDate=2021-08&toDate=2022
 
 average house cost:
 https://tradingeconomics.com/switzerland/housing-index
+and https://data.snb.ch/en/topics/uvo/cube/plimoinchq?fromDate=2021-Q2&toDate=2022-Q2&dimSel=D0(EW,EH,MH),D1(TP3,TP1,TP2,AP,TP)
 
-CH stock market:
-https://tradingeconomics.com/switzerland/stock-market
+Interest rates on new loan agreements, by Maturity:
+https://data.snb.ch/en/topics/ziredev/cube/zikredlauf?fromDate=2021-06&toDate=2022-06&dimSel=D0(FH,FI),D1(L6M1J,L23J,L35J,L710J,L1015J),D2(MP0,MP1,AK)
+
+Interest rates on new loan agreements, by loan size:
+https://data.snb.ch/en/topics/ziredev/cube/zikredvol?fromDate=2021-06&toDate=2022-06&dimSel=D0(FH,FI),D1(K50000100000F,K100000500000F,K5000001MF,K15MF,K515MF),D2(MP0,25PQP,MP1,75PQP,AK)
+
+Interest rates on new loan agreements, by risk level:
+https://data.snb.ch/en/topics/ziredev/cube/zikredkla?fromDate=2021-06&toDate=2022-06&dimSel=D0(K,FH,FI),D1(K1,K2,K3,K4,K5,K6),D2(MP0,25PQP,MP1,75PQP,AK)
+
+CH stock market (SPI):
+https://data.snb.ch/en/topics/finma/cube/capchstocki
+
+Capital movements in the shares of swiss companies:
+https://data.snb.ch/en/topics/finma/cube/capmovshare
 
 core inflation:
 https://tradingeconomics.com/switzerland/core-inflation-rate
+and https://data.snb.ch/en/topics/uvo/chart/plkoprinflach
+
+Total payments and cash withdrawals (Consumer spending):
+https://data.snb.ch/en/topics/finma/cube/zavezaluba?fromDate=2019-07&toDate=2022-07&dimSel=D0(ZT,PGT,PGKL,DG,BT,BE),D1(K,D,EG),D2(IZ,AZ),D3(II,IA),D4(TT,BMF,BTF)
+
+Payment transactions via Swiss Interbank Clearing (SIC) (Consumer spending):
+https://data.snb.ch/en/topics/finma/cube/zavesic?fromDate=2019-08&toDate=2022-08&dimSel=D0(T0,MT0,DA0,T1,MT1,DA1,149990,50009999990,1MM0,149991,50009999991,1MM1)
 
 central bank balance sheet:
 https://tradingeconomics.com/switzerland/central-bank-balance-sheet
 
 Further possible datasets:
 
+More financial numbers about Switzerland: https://data.snb.ch/en/publishingSet/B
 Netherland: https://www.kadaster.nl/zakelijk/vastgoedinformatie/vastgoedcijfers/vastgoeddashboard/aantal-woningen
-further sources:
-https://data.europa.eu/data/datasets/kadaster-vastgoed-dashboard?locale=en
+EU stuff: https://data.europa.eu/data/datasets/kadaster-vastgoed-dashboard?locale=en
