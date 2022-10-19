@@ -6,7 +6,7 @@ https://tradingeconomics.com/switzerland/home-ownership-rate
 Total active mortgage loan volume in CH:
 https://data.snb.ch/en/topics/banken/cube/bakredinausbm?fromDate=2008-07&toDate=2022-07&dimSel=D1(T0,I,A),D2(H),D3(F,B),D0(AV1)
 
-Historical mortgage interest rate in CH:
+Historical mortgage interest rate in CH (fixed, saron, libor):
 https://data.snb.ch/en/topics/ziredev/cube/zikrepro?fromDate=2021-08&toDate=2022-08&dimSel=D0(M,05Q),D1(MV,11,30,50,70,10,HYP_15)
 
 average house cost:
