@@ -1,4 +1,10 @@
-Research Question: How are rising mortgage rates affecting the Housing Market? (Is it still worth to buy a house now?, Could it be good time to buy a house in 5 years?, Are there differencies when comparing Switzerland to the USA?)
+Research Question: 
+Real Estate Mortgage Interest Rate CH <"CORRELATION"> House Prices CH
+Where is correlation bigger? Why? Cause?
+Real Estate Mortgage Interest Rate USA <"CORRELATION"> House Prices USA
+
+Detail:
+(How are rising mortgage rates affecting the Housing Market? (Is it still worth to buy a house now?, Could it be good time to buy a house in 5 years?, Are there differencies when comparing Switzerland to the USA?))
 
 Example papers:
 https://www.credit-suisse.com/media/assets/private-banking/docs/ch/privatkunden/eigenheim-finanzieren/immobilienstudie-2022-en.pdf
