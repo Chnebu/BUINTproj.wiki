@@ -58,6 +58,10 @@ USA OFFICIAL STATS: ------------------------------------------------------------
 https://fred.stlouisfed.org/series/MORTGAGE30US
 and table data: https://www.freddiemac.com/pmms/pmms30
 
+5y mortgage interest rates
+https://fred.stlouisfed.org/series/MORTGAGE5US
+
+
 Average US Real estate prices:
 https://fred.stlouisfed.org/series/ASPUS
 
