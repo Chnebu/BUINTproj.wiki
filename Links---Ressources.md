@@ -62,8 +62,10 @@ and table data: https://www.freddiemac.com/pmms/pmms30
 https://fred.stlouisfed.org/series/MORTGAGE5US
 
 
-Average US Real estate prices:
+Average & predicted US Real estate prices:
 https://fred.stlouisfed.org/series/ASPUS
+&
+https://www.zillow.com/research/data/
 
 US homeownership rate:
 https://fred.stlouisfed.org/series/RHORUSQ156N
